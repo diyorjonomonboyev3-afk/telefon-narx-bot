@@ -1,3 +1,4 @@
+import os
 import threading
 from flask import Flask
 
@@ -11,11 +12,11 @@ def run_web():
     port = int(os.environ.get("PORT", 10000))
     app.run(host="0.0.0.0", port=port)
 
-threading.Thread(target=run_web, daemon=True).start()import os
+threading.Thread(target=run_web, daemon=True).start()
 import telebot
 from telebot import types
 
-TOKEN = os.getenv("8812484047:AAHDy30a9uHf5oFaoxcGHRzdPcB1cYKO4xI")
+TOKEN = os.getenv("BOT_TOKEN")
 ADMIN_ID = 8641518669  # O'zingizning Telegram ID raqamingiz (@userinfobot dan oling)
 
 # Hamma narxlarni birdaniga boshqarish koeffitsiyenti:
