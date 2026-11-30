@@ -127,6 +127,9 @@ CATALOG = {
             "iPhone 15 / 15 Plus": 4900000,
             "iPhone 15 Pro / Pro Max": 6700000,
             "iPhone 16 / 16 Pro Max": 8000000,
+            "iPhone 17 / 17 Pro": 1200000,
+            "iPhone 17 / 17 Pro Max": 1500000,
+            "iPhone 18 / 18 Pro Max": 1800000,
         }
     },
     "Redmi / Poco": {
